@@ -9,10 +9,8 @@
 <meta name="theme-color" content="#a4cfe6">
 <link rel="icon" href="icone.png">
 <link rel="preload" href="f/bricolage.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="p/vue0.webp" as="image" media="(min-aspect-ratio:85/100)" fetchpriority="high">
-<link rel="preload" href="p/vue0-m.webp" as="image" media="(max-aspect-ratio:85/100)" fetchpriority="high">
-<link rel="stylesheet" href="style.css?v=2">
-<script type="module" src="app.js?v=2"></script>
+<link rel="stylesheet" href="style.css?v=3">
+<script type="module" src="app.js?v=3"></script>
 </head>
 <body>
 <a class="evite" href="#contenu">Aller au contenu</a>
@@ -23,7 +21,7 @@
 </header>
 <main id="contenu">
 <div class="descente" id="haut" data-vue="0">
-  <div class="fond" aria-hidden="true"><canvas id="toile"></canvas><div class="charge"><i></i></div></div>
+  <div class="fond debut" aria-hidden="true"><picture><source media="(max-aspect-ratio:85/100)" srcset="p/s0-mp.webp 720w,p/s0-m.webp 1080w" sizes="max(100vw,57vh)"><img class="vue ici" src="p/s0-dp.webp" srcset="p/s0-dp.webp 1280w,p/s0-d.webp 1920w" sizes="max(100vw,178vh)" width="1920" height="1080" alt="" fetchpriority="high" decoding="async"></picture><picture><source media="(max-aspect-ratio:85/100)" srcset="p/s1-mp.webp 720w,p/s1-m.webp 1080w" sizes="max(100vw,57vh)"><img class="vue" src="p/s1-dp.webp" srcset="p/s1-dp.webp 1280w,p/s1-d.webp 1920w" sizes="max(100vw,178vh)" width="1920" height="1080" alt="" decoding="async"></picture><picture><source media="(max-aspect-ratio:85/100)" srcset="p/s2-mp.webp 720w,p/s2-m.webp 1080w" sizes="max(100vw,57vh)"><img class="vue" src="p/s2-dp.webp" srcset="p/s2-dp.webp 1280w,p/s2-d.webp 1920w" sizes="max(100vw,178vh)" width="1920" height="1080" alt="" decoding="async"></picture><picture><source media="(max-aspect-ratio:85/100)" srcset="p/s3-mp.webp 720w,p/s3-m.webp 1080w" sizes="max(100vw,57vh)"><img class="vue" src="p/s3-dp.webp" srcset="p/s3-dp.webp 1280w,p/s3-d.webp 1920w" sizes="max(100vw,178vh)" width="1920" height="1080" alt="" decoding="async"></picture><picture><source media="(max-aspect-ratio:85/100)" srcset="p/s4-mp.webp 720w,p/s4-m.webp 1080w" sizes="max(100vw,57vh)"><img class="vue" src="p/s4-dp.webp" srcset="p/s4-dp.webp 1280w,p/s4-d.webp 1920w" sizes="max(100vw,178vh)" width="1920" height="1080" alt="" decoding="async"></picture><picture><source media="(max-aspect-ratio:85/100)" srcset="p/s5-mp.webp 720w,p/s5-m.webp 1080w" sizes="max(100vw,57vh)"><img class="vue" src="p/s5-dp.webp" srcset="p/s5-dp.webp 1280w,p/s5-d.webp 1920w" sizes="max(100vw,178vh)" width="1920" height="1080" alt="" decoding="async"></picture></div>
   <nav class="altitude" aria-label="Étapes de la visite">
     <span class="fil" aria-hidden="true"><i></i></span>
     <ol><li><a href="#haut" data-etape="0" aria-label="Départ"></a></li><li><a href="#metiers" data-etape="1" aria-label="Ouvrages d’art"></a></li><li><a href="#batiment" data-etape="2" aria-label="Bâtiment"></a></li><li><a href="#depigeonnage" data-etape="3" aria-label="Dépigeonnage"></a></li><li><a href="#nettoyage" data-etape="4" aria-label="Nettoyage"></a></li></ol>
@@ -32,7 +30,7 @@
   <section class="etape depart"><div class="tenu"><div class="titre">
     <h1>Là où l’échelle s’arrête</h1>
     <p>Travaux acrobatiques et accès difficiles, à Gap et dans les Hautes-Alpes.</p>
-    <div class="actions"><a class="bouton" href="#devis">Demander un devis</a><a class="bouton clair" href="#metiers" data-etape="1">Descendre avec lui</a></div>
+    <div class="actions"><a class="bouton" href="#devis">Demander un devis</a><a class="bouton clair" href="#metiers" data-etape="1">Voir nos métiers</a></div>
   </div></div></section>
   <section class="etape" id="metiers"><div class="tenu"><div class="fiche"><h2>Ouvrages d’art</h2><p>Contrôles, prises de vues, lignes de vie, mise en sécurité et confortement.</p></div></div></section>
   <section class="etape" id="batiment"><div class="tenu"><div class="fiche"><h2>Bâtiment</h2><p>Toitures, recherche de fuites, enduits de façade, étanchéité, zinguerie et peinture.</p></div></div></section>
