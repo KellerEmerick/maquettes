@@ -97,7 +97,7 @@ footer{background:var(--encre);color:#f3ebe5;padding:clamp(48px,6vw,90px) var(--
   
   .tenu{align-items:flex-end;padding-bottom:22px}
   .depart .tenu{padding-bottom:68px}
-  .arrivee .tenu{align-items:flex-start;padding-top:22px}.fin p{font-size:clamp(40px,11.5vw,64px);max-width:3.6em;margin-bottom:18px}
+  .arrivee .tenu{padding-bottom:30px}.fin p{font-size:clamp(40px,11.5vw,72px);max-width:none;margin-bottom:16px}
   .fiche{width:calc(100% - 34px);padding:22px 24px 26px}
   .fiche p{font-size:18px;margin-top:10px}
   .altitude ol,.fil{right:0;top:17%;bottom:37%}.altitude output{right:0;top:calc(17% - 52px);width:52px;font-size:18px}
