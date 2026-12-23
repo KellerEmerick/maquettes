@@ -34,6 +34,7 @@ header nav a:hover{text-decoration:underline}
 .arrivee{height:calc(var(--haut)*1.5)}
 .tenu{position:sticky;top:0;height:var(--haut);padding:0 var(--bord);display:flex;align-items:center;opacity:var(--o,1)}
 .hors .tenu{visibility:hidden}
+.js .etape:not(.depart,.arrivee) .tenu{position:fixed;left:0;right:0;pointer-events:none}
 .titre,.fiche{pointer-events:auto}
 .depart .tenu{align-items:flex-end;padding-bottom:clamp(60px,10vh,104px)}
 .titre{color:#fff;max-width:min(92vw,1100px)}
